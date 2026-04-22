@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "188325411053",
+    "project_id": "bharhmasta-gymm",
+    "storage_bucket": "bharhmasta-gymm.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:188325411053:android:429abda4b56f19f85074e4",
+        "android_client_info": {
+          "package_name": "brahmastra.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmDKJBdm4zdirV9_huItCqiYDRBM164SQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
